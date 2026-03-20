@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber ID | cyber_09111</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #050505;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Arka Plan GIF Katmanı */
+        .bg-gif {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* Senin Pinterest GIF Linkin (Dinamik ve Hareketli) */
+            background: url('https://i.pinimg.com/originals/08/46/cf/0846cfade904c4a86e2930650b01aaaa.gif') no-repeat center center;
+            background-size: cover;
+            z-index: -1;
+            filter: brightness(0.6) contrast(1.1);
+        }
+
+        /* Cam (Glassmorphism) Panel - Dahada Görünür Hale Getirildi */
+        .container {
+            background: rgba(10, 10, 18, 0.85); /* Arka planı daha koyu ve az şeffaf */
+            backdrop-filter: blur(20px); /* Bulanıklık artırıldı */
+            -webkit-backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 0, 255, 0.5); /* Kenarlık daha belirgin */
+            border-radius: 20px;
+            padding: 50px;
+            width: 420px;
+            text-align: center;
+            box-shadow: 0 0 60px rgba(255, 0, 255, 0.4); /* Neon gölgesi artırıldı */
+            animation: fadeIn 1s ease-in-out;
+            position: relative;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Ortadaki Logo (Hizliresim linkin) */
+        .center-logo {
+            width: 140px; /* Biraz daha büyütüldü */
+            height: auto;
+            margin-bottom: 25px;
+            /* Logo parlaması artırıldı */
+            filter: drop-shadow(0 0 15px rgba(0, 242, 255, 0.8));
+        }
+
+        /* Başlık ve "EMIL CORE" yazıları TAMAMEN KALDIRILDI */
+
+        /* Metin */
+        p {
+            color: #fff; /* Daha net olması için beyaz yapıldı */
+            font-size: 1rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+        }
+
+        /* PROFIL ALANI */
+        .profile-area {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        /* Daire Şeklindeki Profil GIF'i */
+        .insta-profile-gif {
+            width: 160px; /* Biraz büyütüldü */
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ff00ff;
+            box-shadow: 0 0 30px #ff00ff;
+            cursor: pointer;
+        }
+
+        /* Buton Grubu */
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        /* Ana Buton (İngilizce ve Link Eklendi) */
+        .instagram-btn {
+            background: transparent;
+            color: #00f2ff;
+            border: 2px solid #00f2ff;
+            padding: 14px 30px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            width: 100%;
+            letter-spacing: 2px;
+            text-decoration: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        .instagram-btn:hover {
+            background: #00f2ff;
+            box-shadow: 0 0 30px #00f2ff;
+            color: #000;
+        }
+
+        /* Dekoratif Tarama Çizgisi */
+        .scanline {
+            width: 100%;
+            height: 100px;
+            z-index: 10;
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(255, 255, 255, 0.03) 50%, rgba(0, 0, 0, 0) 100%);
+            position: absolute;
+            bottom: 100%;
+            animation: scan 5s linear infinite;
+        }
+
+        @keyframes scan {
+            0% { bottom: 100%; }
+            100% { bottom: -100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-gif"></div>
+    <div class="scanline"></div>
+
+    <div class="container">
+        <img src="https://i.hizliresim.com/1m81njy.png" alt="Logo" class="center-logo">
+
+        <p>Authentication complete. Access granted to cyber_09111 terminal. Check your status below.</p>
+        
+        <div class="profile-area">
+            <a href="https://www.instagram.com/cyber_09111/" target="_blank">
+                <img src="https://i.pinimg.com/originals/0f/22/b4/0f22b49de258002111cc131288f6296c.gif" alt="Profile" class="insta-profile-gif">
+            </a>
+        </div>
+
+        <div class="btn-group">
+            <a href="https://www.instagram.com/cyber_09111/" target="_blank" class="instagram-btn">
+                FOLLOW ON INSTAGRAM
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
